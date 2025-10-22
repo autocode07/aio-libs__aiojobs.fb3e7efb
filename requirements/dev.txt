@@ -3,4 +3,4 @@
 flit==3.7.1
 mypy==0.982
 pre-commit==2.20.0
-pytest-sugar==0.9.5
+pytest-sugar==1.1.1
