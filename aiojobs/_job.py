@@ -138,7 +138,7 @@ class Job(Generic[_T]):
         self._closed = True
 
     def _report_exception(self, exc: BaseException) -> None:
-        assert self._scheduler is not None
+        """TODO: Implement this function"""
         context = {"message": "Job processing failed", "job": self, "exception": exc}
         if self._source_traceback is not None:
             context["source_traceback"] = self._source_traceback
