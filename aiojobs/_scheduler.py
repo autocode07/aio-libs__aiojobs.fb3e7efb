@@ -71,7 +71,8 @@ class Scheduler(Collection[Job[object]]):
 
     @property
     def close_timeout(self) -> Optional[float]:
-        return self._close_timeout
+        """TODO: Implement this function"""
+        pass
 
     @property
     def active_count(self) -> int:
