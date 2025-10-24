@@ -79,7 +79,8 @@ class Scheduler(Collection[Job[object]]):
 
     @property
     def pending_count(self) -> int:
-        return self._pending.qsize()
+        """TODO: Implement this function"""
+        pass
 
     @property
     def closed(self) -> bool:
