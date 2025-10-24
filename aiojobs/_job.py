@@ -39,6 +39,7 @@ class Job(Generic[_T]):
         return f"<Job {state}coro=<{self._coro}>>"
 
     @property
+    @property
     def active(self) -> bool:
         return not self.closed and not self.pending
 
