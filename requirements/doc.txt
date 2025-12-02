@@ -1,2 +1,2 @@
-sphinx==5.2.3
+sphinx==9.0.1
 sphinxcontrib-asyncio==0.3.0
